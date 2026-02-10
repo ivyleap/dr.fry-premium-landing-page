@@ -1,0 +1,8 @@
+{
+  "name": "Dr.Fry Premium Landing Page",
+  "description": "A high-performance landing page for Dr.Fry, the revolutionary molecular cooking fryer technology, featuring AI-powered consulting and modern UI design.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
